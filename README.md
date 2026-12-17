@@ -130,7 +130,6 @@ Notes for submitting the addon at [statamic.com/addons](https://statamic.com/add
 - **Description:** use the first two paragraphs of this README, then the install steps. The screenshots are in `art/` (page, dashboard, dark, mobile, empty state and the Statamic 5 dashboard).
 - **Categories:** Security, Developer tools. **Source and support:** this repository and its issues.
 - Tag a release (`v1.0.0`) on GitHub and submit it from the Statamic Marketplace seller dashboard. The addon's `composer.json` already carries the `statamic-addon` type and the `extra.statamic` name and description the Marketplace reads.
-- **Packagist:** laravel-security-alerts (and its core, security-advisories) must be on Packagist before this addon can be installed from there; until then sites need `composer config repositories.lsa vcs https://github.com/Ruvelo/laravel-security-alerts` and `composer config repositories.sa vcs https://github.com/Ruvelo/security-advisories`.
 
 ## Contributing
 
